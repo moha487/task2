@@ -1,107 +1,91 @@
-# 🚀 First REST API with Spring Boot
+# First REST API with Spring Boot
 
-This project is a **beginner-friendly RESTful API** built using **Java**
-and **Spring Boot**. It demonstrates the core principles of REST
-architecture and implements basic **CRUD (Create, Read, Update,
-Delete)** operations on a simple **Product Catalog**.
+This is a simple REST API built with **Java** and **Spring Boot**.\
+It shows how to create basic **CRUD operations** (Create, Read, Update,
+Delete) for products.
 
-The main goal of this project is to help newcomers understand how to
-design, build, and test REST APIs in a **clean and structured way**
-using Spring Boot.
+This project is ideal for **beginners learning Spring Boot and REST
+APIs**.
 
 ------------------------------------------------------------------------
 
-## 📦 Features
+## Features
 
--   ✅ Create new products\
--   🔍 Retrieve all products or a single product by ID\
--   ✏️ Update existing products\
--   ❌ Delete products\
--   💾 Uses H2 in-memory database\
--   🧪 Easy to test using Postman or `curl`
+-   Create a product
+-   Get all products
+-   Get a product by ID
+-   Update a product
+-   Delete a product
+-   Uses H2 in-memory database
 
 ------------------------------------------------------------------------
 
-## 🛠 Technologies Used
+
+
+
+
+<img width="1886" height="1069" alt="get" src="https://github.com/user-attachments/assets/70548e5d-74e5-493a-b363-40a22ac60741" />
+<img width="1919" height="850" alt="delete" src="https://github.com/user-attachments/assets/08da7025-9385-457e-b88b-2d2ed8f24634" />
+<img width="1908" height="1068" alt="database" src="https://github.com/user-attachments/assets/7d1d465a-75a2-4069-b321-88f13ad97915" />
+<img width="1894" height="1062" alt="get-all" src="https://github.com/user-attachments/assets/8c5c241a-9c61-4f48-a10a-470c30501bba" />
+
+
+
+## Technologies
 
 -   Java 17+
 -   Spring Boot
 -   Spring Web
 -   Maven
--   H2 In-Memory Database
+-   H2 Database
 
 ------------------------------------------------------------------------
 
-## 📁 Project Structure
+## How to Run
 
-    src/
-    └── main/
-        └── java/com/springstarter/first_rest_api/
-            ├── FirstRestApiApplication.java
-            └── product/
-                ├── api/
-                │   ├── ProductController.java
-                │   ├── request/
-                │   │   ├── ProductRequest.java
-                │   │   └── UpdateProductRequest.java
-                │   └── response/
-                │       └── ProductResponse.java
-                ├── domain/
-                │   └── Product.java
-                └── repository/
-                    └── ProductRepository.java
-
-------------------------------------------------------------------------
-
-## 🚀 Getting Started
-
-### Prerequisites
-
--   Java 17 or higher
--   Maven
-
-### Running the Application
+1.  Clone the project
 
 ``` bash
 git clone <repository-url>
+```
+
+2.  Open the project folder
+
+``` bash
 cd first-rest-api-java-master
+```
+
+3.  Run the application
+
+``` bash
 ./mvnw spring-boot:run
 ```
 
-The application will start at:
+The app runs at:
 
     http://localhost:8080
 
 ------------------------------------------------------------------------
 
-## 🔗 API Endpoints
+## API Endpoints
 
-  HTTP Method   Endpoint           Description
-  ------------- ------------------ ----------------------------
-  GET           `/products`        Retrieve all products
-  GET           `/products/{id}`   Retrieve product by ID
-  POST          `/products`        Create a new product
-  PUT           `/products/{id}`   Update an existing product
-  DELETE        `/products/{id}`   Delete a product
+-   `GET /products` → Get all products\
+-   `GET /products/{id}` → Get product by ID\
+-   `POST /products` → Create product\
+-   `PUT /products/{id}` → Update product\
+-   `DELETE /products/{id}` → Delete product
 
 ------------------------------------------------------------------------
 
-## 🗃 Database Access (H2 Console)
+## H2 Database
 
-Access the H2 console at:
+H2 Console:
 
     http://localhost:8080/h2-console
 
-**JDBC URL:** `jdbc:h2:mem:testdb`\
-**Username:** `sa`\
-**Password:** *(leave empty)*
+Login details: - JDBC URL: `jdbc:h2:mem:testdb` - Username: `sa` -
+Password: empty
 
 ------------------------------------------------------------------------
 
-## 📄 License
 
-This project is licensed under the **MIT License**.
-
-------------------------------------------------------------------------
-
-🎉 Happy Coding!
